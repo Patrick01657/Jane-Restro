@@ -2,151 +2,206 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jane Restro | Restaurant</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jane Restro | Taste Beyond Ordinary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
+<div class="menu-shell">
 
-<header class="header">
-  <a href="#" class="brand">JANE RESTRO</a>
-  <nav>
-    <a href="#story">Our Story</a>
-    <a href="#menu">The Menu</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <a href="#menu" class="header-btn">Explore Menu ↗</a>
+<header class="hero">
+<p class="eyebrow">A Place for Good Taste</p>
+<h1>JANE <span>RESTRO</span></h1>
+<p class="tagline">Good food. Beautiful moments. A little taste of something special.</p>
+<div class="hero-note">
+<span>✦ Freshly prepared</span>
+<span>✦ Made with care</span>
+</div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="hero-content">
-      <p class="eyebrow">FRESH INGREDIENTS · HONEST FLAVOURS</p>
-      <h1>Good food.<br><em>Beautiful moments.</em></h1>
-      <p class="hero-text">
-        A little warmth, a little creativity, and a whole lot of flavour.
-        Discover food made to bring people together.
-      </p>
-      <a href="#menu" class="primary-btn">Discover our menu <span>↗</span></a>
-    </div>
-    <div class="hero-image">
-      <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1200" alt="Fresh restaurant meal">
-      <div class="image-label">MADE WITH CARE · SERVED WITH LOVE</div>
-    </div>
-  </section>
+<nav class="jump-nav" aria-label="Menu categories">
+<a href="#mains">Main Course</a>
+<a href="#snacks">Starters</a>
+<a href="#desserts">Desserts</a>
+<a href="#drinks">Drinks</a>
+</nav>
 
-  <section class="story" id="story">
-    <div class="story-number">01 / OUR PHILOSOPHY</div>
-    <div>
-      <h2>Simple ingredients.<br><em>Extraordinary experiences.</em></h2>
-      <p>We believe memorable meals begin with fresh ingredients, thoughtful preparation, and a welcoming table. Every dish has a story, and we'd love to share ours with you.</p>
-    </div>
-  </section>
+<main class="menu-content">
 
-  <section class="menu-section" id="menu">
-    <div class="section-top">
-      <div>
-        <p class="eyebrow">A TASTE OF SOMETHING SPECIAL</p>
-        <h2>Explore the <em>menu.</em></h2>
-      </div>
-      <p class="section-note">Thoughtfully prepared dishes<br>for every kind of appetite.</p>
-    </div>
+<section id="mains" class="menu-section">
+<div class="section-head">
+<span class="section-num">01</span>
+<div>
+<h2>Main Course</h2>
+<p>Hearty plates, rich flavours and satisfying favourites.</p>
+</div>
+</div>
 
-    <div class="menu-heading">
-      <span>01</span>
-      <h3>Starters & Small Plates</h3>
-      <span class="heading-line"></span>
-    </div>
+<div class="menu-list">
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85" alt="A bowl of ramen noodles" loading="eager">
+<span class="pill">Popular</span>
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Japanese Ramen Bowl</h3><span class="price">Rs. 390</span></div>
+<p>Warm noodle broth with fresh vegetables, herbs and a rich savoury finish.</p>
+</div>
+</article>
 
-    <div class="menu-grid">
-      <article class="food-card featured">
-        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=900" alt="Fresh vegetable salad">
-        <div class="food-info">
-          <div><h4>Garden Fresh Salad</h4><span>NPR 350</span></div>
-          <p>Seasonal greens, fresh vegetables and house dressing.</p>
-        </div>
-      </article>
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85" alt="Creamy pasta served with herbs" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Creamy Alfredo Pasta</h3><span class="price">Rs. 420</span></div>
+<p>Silky cream sauce, perfectly cooked pasta, parmesan and fresh herbs.</p>
+</div>
+</article>
 
-      <article class="food-card">
-        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=900" alt="Golden crispy samosas">
-        <div class="food-info">
-          <div><h4>Crispy Samosa</h4><span>NPR 180</span></div>
-          <p>Golden pastry filled with spiced potatoes and herbs.</p>
-        </div>
-      </article>
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Grilled food served on a platter" loading="lazy">
+<span class="pill">Chef's Pick</span>
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Grilled Chicken Platter</h3><span class="price">Rs. 520</span></div>
+<p>Juicy grilled chicken served with seasoned sides and house dressing.</p>
+</div>
+</article>
 
-      <article class="food-card">
-        <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=900" alt="Fresh bruschetta">
-        <div class="food-info">
-          <div><h4>Tomato Bruschetta</h4><span>NPR 320</span></div>
-          <p>Toasted bread topped with tomato, basil and olive oil.</p>
-        </div>
-      </article>
-    </div>
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Classic Garden Pizza</h3><span class="price">Rs. 480</span></div>
+<p>Golden crust topped with mozzarella, garden vegetables and signature sauce.</p>
+</div>
+</article>
+</div>
+</section>
 
-    <div class="menu-heading">
-      <span>02</span>
-      <h3>Main Course</h3>
-      <span class="heading-line"></span>
-    </div>
+<section id="snacks" class="menu-section">
+<div class="section-head">
+<span class="section-num">02</span>
+<div>
+<h2>Starters & Snacks</h2>
+<p>Little bites that make a big impression.</p>
+</div>
+</div>
 
-    <div class="main-dishes">
-      <article class="main-card">
-        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=1000" alt="Indian curry">
-        <div class="main-overlay">
-          <span>CHEF'S FAVOURITE</span>
-          <h4>Royal Butter Chicken</h4>
-          <p>Creamy tomato gravy with aromatic spices and fresh herbs.</p>
-          <strong>NPR 650</strong>
-        </div>
-      </article>
+<div class="menu-list">
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Juicy burger with fresh toppings" loading="lazy">
+<span class="pill">Favourite</span>
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Signature Cheese Burger</h3><span class="price">Rs. 350</span></div>
+<p>Grilled patty, melted cheese, crisp lettuce and our special burger sauce.</p>
+</div>
+</article>
 
-      <article class="main-card">
-        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1000" alt="Traditional rice meal">
-        <div class="main-overlay">
-          <span>LOCAL CLASSIC</span>
-          <h4>Traditional Nepali Thali</h4>
-          <p>A comforting selection of rice, lentils, curry and seasonal sides.</p>
-          <strong>NPR 450</strong>
-        </div>
-      </article>
-    </div>
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85" alt="Golden crispy french fries" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Golden French Fries</h3><span class="price">Rs. 180</span></div>
+<p>Freshly fried potato strips with a crisp golden finish and seasoning.</p>
+</div>
+</article>
 
-    <div class="menu-heading">
-      <span>03</span>
-      <h3>Drinks & Desserts</h3>
-      <span class="heading-line"></span>
-    </div>
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=85" alt="Fresh colourful salad bowl" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Fresh Garden Salad</h3><span class="price">Rs. 240</span></div>
+<p>A refreshing mix of seasonal vegetables with a light house dressing.</p>
+</div>
+</article>
+</div>
+</section>
 
-    <div class="simple-menu">
-      <div><h4>Fresh Lemonade</h4><p>Fresh lemon, mint and a hint of sweetness.</p><strong>NPR 150</strong></div>
-      <div><h4>Cold Coffee</h4><p>Chilled coffee blended with creamy milk.</p><strong>NPR 220</strong></div>
-      <div><h4>Chocolate Brownie</h4><p>Rich chocolate brownie with a soft centre.</p><strong>NPR 280</strong></div>
-      <div><h4>Classic Cheesecake</h4><p>Smooth cream cheese on a buttery crust.</p><strong>NPR 350</strong></div>
-    </div>
-  </section>
+<section id="desserts" class="menu-section">
+<div class="section-head">
+<span class="section-num">03</span>
+<div>
+<h2>Desserts</h2>
+<p>A sweet ending to a lovely meal.</p>
+</div>
+</div>
 
-  <section class="quote-section">
-    <p>“A good meal is more than food.<br>It's a memory waiting to happen.”</p>
-    <span>THE JANE RESTRO EXPERIENCE</span>
-  </section>
+<div class="menu-list">
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=85" alt="Slice of creamy cheesecake" loading="lazy">
+<span class="pill">Sweet Pick</span>
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Classic Cheesecake</h3><span class="price">Rs. 280</span></div>
+<p>Rich, smooth cheesecake with a buttery crumb base.</p>
+</div>
+</article>
 
-  <footer id="contact">
-    <div>
-      <a href="#" class="brand footer-brand">JANE RESTRO</a>
-      <p>Good food. Beautiful moments.</p>
-    </div>
-    <div class="footer-contact">
-      <h4>VISIT US</h4>
-      <p>Your Restaurant Address, Nepal</p>
-      <p>Phone: +977 98XXXXXXXX</p>
-    </div>
-    <div class="footer-bottom">© 2026 Jane Restro. All rights reserved.</div>
-  </footer>
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85" alt="Chocolate brownie dessert" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Chocolate Brownie</h3><span class="price">Rs. 220</span></div>
+<p>Soft-centred chocolate brownie with a deep cocoa flavour.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section id="drinks" class="menu-section">
+<div class="section-head">
+<span class="section-num">04</span>
+<div>
+<h2>Drinks & Refreshments</h2>
+<p>Something refreshing for every mood.</p>
+</div>
+</div>
+
+<div class="menu-list">
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Freshly prepared coffee" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Classic Cappuccino</h3><span class="price">Rs. 190</span></div>
+<p>Rich espresso topped with steamed milk and a smooth foam finish.</p>
+</div>
+</article>
+
+<article class="card">
+<div class="card-media">
+<img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?auto=format&fit=crop&w=900&q=85" alt="Refreshing citrus drink with ice" loading="lazy">
+</div>
+<div class="card-body">
+<div class="card-title-row"><h3>Fresh Citrus Cooler</h3><span class="price">Rs. 160</span></div>
+<p>A chilled citrus refreshment with a bright, fresh flavour.</p>
+</div>
+</article>
+</div>
+</section>
 </main>
 
+<footer class="footer">
+<div class="footer-brand">JANE RESTRO</div>
+<p>Made for good food and even better moments.</p>
+<p class="footer-hours">Visit us · Enjoy every bite</p>
+<a href="#top" class="back-top">↑ Back to top</a>
+</footer>
+
+</div>
 </body>
 </html>
